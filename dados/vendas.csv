@@ -1,0 +1,16 @@
+data,produto,categoria,vendas,defeitos,tempo_producao_min
+2024-01-02,Produto A,Eletrônico,150,3,45
+2024-01-03,Produto B,Eletrônico,85,8,52
+2024-01-04,Produto A,Eletrônico,200,1,41
+2024-01-05,Produto C,Mecânico,310,0,38
+2024-01-06,Produto B,Eletrônico,90,12,61
+2024-01-07,Produto A,Eletrônico,175,2,43
+2024-01-08,Produto C,Mecânico,75,15,70
+2024-01-09,Produto D,Mecânico,220,1,39
+2024-01-10,Produto B,Eletrônico,95,9,58
+2024-01-11,Produto A,Eletrônico,180,4,44
+2024-01-12,Produto C,Mecânico,310,0,37
+2024-01-13,Produto D,Mecânico,130,2,40
+2024-01-14,Produto B,Eletrônico,60,18,75
+2024-01-15,Produto A,Eletrônico,195,3,42
+2024-01-16,Produto C,Mecânico,280,1,38
