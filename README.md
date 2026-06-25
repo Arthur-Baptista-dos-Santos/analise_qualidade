@@ -9,56 +9,101 @@
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-2.x-darkblue)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-orange)
+![Seaborn](https://img.shields.io/badge/Seaborn-0.12-teal)
 ![Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-Yellow%20Belt-yellow)
 
 ---
 
-## `Objetivo`
+## `O que faz`
 
-Identificar padrões, outliers e instabilidades em processos de produção usando análise exploratória de dados e controle estatístico de processo (CEP).
+Analisa dados de defeitos de produção usando estatística descritiva e controle estatístico de processo (CEP). Identifica produtos problemáticos, detecta outliers e monitora a estabilidade do processo com ferramentas do Lean Six Sigma.
 
 ---
 
-## `Ferramentas Implementadas`
+## `Ferramentas implementadas`
 
 | `Ferramenta` | `Descrição` | `Arquivo` |
 |---|---|---|
-| EDA | Análise exploratória completa com estatística descritiva | `src/analise.py` |
-| Diagrama de Pareto | Identificação dos produtos com mais defeitos (regra 80/20) | `src/graficos.py` |
-| Histograma | Distribuição de defeitos com análise de assimetria | `src/graficos.py` |
+| EDA | Análise exploratória com estatística descritiva completa | `src/analise.py` |
+| Diagrama de Pareto | Identifica os produtos com mais defeitos (regra 80/20) | `src/graficos.py` |
+| Histograma | Distribuição de defeitos com análise de assimetria (skewness) | `src/graficos.py` |
 | Boxplot + IQR | Detecção de outliers por intervalo interquartil | `src/outliers.py` |
-| Gráfico de Controle (CEP) | Monitoramento de processo com limites UCL e LCL | `src/controle.py` |
+| Gráfico de Controle (CEP) | Monitoramento do processo com limites UCL e LCL (3σ) | `src/controle.py` |
 
 ---
 
 ## `Resultados`
 
 - **`Produto B`** concentra ~59% de todos os defeitos → prioridade de intervenção
-- **`Skewness de 1.17`** → processo com alta variabilidade e cauda assimétrica à direita
+- **`Skewness: 1.17`** → processo com alta variabilidade e cauda assimétrica à direita
 - **`UCL: 22.59 | LCL: -12.06`** → corredor de controle com desvio padrão elevado (5.8)
 - Nenhum outlier pelo método IQR, mas oscilações significativas nos dias 6 e 12
 
 ---
 
-## `Como Rodar`
+## `Pré-requisitos`
+
+- Python 3.10+
+
+---
+
+## `Instalação`
 
 ```bash
-# Clonar o repositório
-git clone https://github.com/seu-usuario/analise_qualidade.git
+git clone https://github.com/Arthur-Baptista-dos-Santos/analise_qualidade.git
 cd analise_qualidade
 
-# Criar ambiente virtual
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\activate  # Windows
+# source .venv/bin/activate  # Linux/Mac
 
-# Instalar dependências
-pip install pandas matplotlib seaborn
-
-# Executar análises
-python src/analise.py
-python src/graficos.py
-python src/outliers.py
-python src/controle.py
+pip install -r requirements.txt
 ```
 
 ---
+
+## `Uso`
+
+Cada script é independente e pode ser executado separadamente:
+
+```bash
+python src/analise.py    # EDA e estatísticas descritivas
+python src/graficos.py   # Pareto e histograma
+python src/outliers.py   # Detecção de outliers com boxplot
+python src/controle.py   # Gráfico de controle CEP
+```
+
+Os gráficos são salvos automaticamente em `dados/`.
+
+---
+
+## `Estrutura`
+
+```
+analise_qualidade/
+├── dados/
+│   ├── vendas.csv        # dataset de produção
+│   ├── pareto.png        # output — diagrama de Pareto
+│   ├── histograma.png    # output — distribuição de defeitos
+│   ├── boxplot.png       # output — detecção de outliers
+│   └── controle.png      # output — gráfico de controle CEP
+├── src/
+│   ├── analise.py        # EDA e estatísticas descritivas
+│   ├── graficos.py       # Pareto e histograma
+│   ├── outliers.py       # detecção de outliers IQR
+│   └── controle.py       # gráfico de controle CEP
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## `Conceitos aplicados`
+
+- **`EDA`**: análise exploratória para entender distribuição, tendência central e dispersão dos dados
+- **`Diagrama de Pareto`**: regra 80/20 — 80% dos defeitos concentrados em 20% dos produtos
+- **`Skewness`**: assimetria da distribuição — indica se os defeitos se concentram acima ou abaixo da média
+- **`IQR`**: intervalo interquartil — método robusto para detectar outliers sem assumir distribuição normal
+- **`CEP`**: controle estatístico de processo — monitora se o processo está dentro dos limites de 3 desvios padrão (UCL/LCL)
+- **`Lean Six Sigma`**: metodologia de melhoria de processos que guia as análises implementadas
