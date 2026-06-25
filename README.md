@@ -102,8 +102,8 @@ analise_qualidade/
 ## `Conceitos aplicados`
 
 - **`EDA`**: análise exploratória para entender distribuição, tendência central e dispersão dos dados
-- **`Diagrama de Pareto`**: regra 80/20 — 80% dos defeitos concentrados em 20% dos produtos
-- **`Skewness`**: assimetria da distribuição — indica se os defeitos se concentram acima ou abaixo da média
-- **`IQR`**: intervalo interquartil — método robusto para detectar outliers sem assumir distribuição normal
-- **`CEP`**: controle estatístico de processo — monitora se o processo está dentro dos limites de 3 desvios padrão (UCL/LCL)
+- **`Diagrama de Pareto`**: (regra 80/20) 80% dos defeitos concentrados em 20% dos produtos
+- **`Skewness`**: (assimetria da distribuição) indica se os defeitos se concentram acima ou abaixo da média
+- **`IQR`**: (intervalo interquartil) método robusto para detectar outliers sem assumir distribuição normal
+- **`CEP`**: (controle estatístico de processo) monitora se o processo está dentro dos limites de 3 desvios padrão (UCL/LCL)
 - **`Lean Six Sigma`**: metodologia de melhoria de processos que guia as análises implementadas
