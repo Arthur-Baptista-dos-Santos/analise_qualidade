@@ -1,4 +1,4 @@
-import pandas as pd
+﻿import pandas as pd
 import matplotlib.pyplot as plt
 
 
@@ -23,7 +23,7 @@ def grafico_controle(df: pd.DataFrame, media: float, lcl: float, ucl: float) -> 
     ax.axhline(lcl, color="red", linestyle="--", label=f"LCL: {lcl:.2f}")
     ax.set_xlabel("Dia")
     ax.set_ylabel("Defeitos")
-    ax.set_title("Gráfico de Controle — Defeitos por Dia (CEP)")
+    ax.set_title("Gráfico de Controle - Defeitos por Dia (CEP)")
     ax.legend()
 
     plt.tight_layout()

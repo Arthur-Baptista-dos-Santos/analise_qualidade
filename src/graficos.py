@@ -1,4 +1,4 @@
-import pandas as pd
+﻿import pandas as pd
 import matplotlib.pyplot as plt
 
 
@@ -20,7 +20,7 @@ def grafico_pareto(df: pd.DataFrame) -> None:
     ax2.set_ylabel("Acumulado %")
     ax2.axhline(80, color="gray", linestyle="--")
 
-    plt.title("Diagrama de Pareto — Defeitos por Produto")
+    plt.title("Diagrama de Pareto - Defeitos por Produto")
     plt.tight_layout()
     plt.savefig("dados/pareto.png")
     plt.show()
