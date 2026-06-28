@@ -84,10 +84,12 @@ Os gráficos são salvos automaticamente em `dados/`.
 analise_qualidade/
 ├── dados/
 │   ├── vendas.csv        # dataset de produção
-│   ├── pareto.png        # output — diagrama de Pareto
-│   ├── histograma.png    # output — distribuição de defeitos
-│   ├── boxplot.png       # output — detecção de outliers
-│   └── controle.png      # output — gráfico de controle CEP
+│   ├── pareto.png        # output gerado localmente
+│   ├── histograma.png    # output gerado localmente
+│   ├── boxplot.png       # output gerado localmente
+│   └── controle.png      # output gerado localmente
+├── docs/
+│   └── screenshots/      # gráficos versionados para documentação
 ├── src/
 │   ├── analise.py        # EDA e estatísticas descritivas
 │   ├── graficos.py       # Pareto e histograma
@@ -108,6 +110,32 @@ analise_qualidade/
 - **`IQR`**: (intervalo interquartil) método robusto para detectar outliers sem assumir distribuição normal
 - **`CEP`**: (controle estatístico de processo) monitora se o processo está dentro dos limites de 3 desvios padrão (UCL/LCL)
 - **`Lean Six Sigma`**: metodologia de melhoria de processos que guia as análises implementadas
+
+---
+
+## `Demonstração`
+
+**Diagrama de Pareto** — Produto B concentra ~59% dos defeitos, confirmando a regra 80/20 do Lean Six Sigma.
+
+![Diagrama de Pareto](docs/screenshots/pareto.png)
+
+---
+
+**Histograma de Defeitos** — Distribuição assimétrica à direita (skewness 1.17): média 5.3 vs mediana 3.0 indicam cauda longa com dias de alta ocorrência.
+
+![Histograma de Defeitos](docs/screenshots/histograma.png)
+
+---
+
+**Boxplot com Limites IQR** — Limite superior IQR em 19.75; nenhum outlier identificado pelo método, mas variabilidade elevada (IQR amplo).
+
+![Boxplot IQR](docs/screenshots/boxplot.png)
+
+---
+
+**Gráfico de Controle CEP** — Processo dentro dos limites UCL/LCL, mas pico no dia 12 (18 defeitos) sinaliza causa especial a investigar.
+
+![Gráfico de Controle CEP](docs/screenshots/controle.png)
 
 ---
 
