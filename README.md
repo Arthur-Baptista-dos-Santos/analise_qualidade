@@ -115,25 +115,25 @@ analise_qualidade/
 
 ## `Demonstração`
 
-**Diagrama de Pareto** — Produto B concentra ~59% dos defeitos, confirmando a regra 80/20 do Lean Six Sigma.
+**Diagrama de Pareto**: Produto B concentra ~59% dos defeitos, confirmando a regra 80/20 do Lean Six Sigma.
 
 ![Diagrama de Pareto](docs/screenshots/pareto.png)
 
 ---
 
-**Histograma de Defeitos** — Distribuição assimétrica à direita (skewness 1.17): média 5.3 vs mediana 3.0 indicam cauda longa com dias de alta ocorrência.
+**Histograma de Defeitos**: distribuição assimétrica à direita (skewness 1.17), média 5.3 vs mediana 3.0 indicam cauda longa com dias de alta ocorrência.
 
 ![Histograma de Defeitos](docs/screenshots/histograma.png)
 
 ---
 
-**Boxplot com Limites IQR** — Limite superior IQR em 19.75; nenhum outlier identificado pelo método, mas variabilidade elevada (IQR amplo).
+**Boxplot com Limites IQR**: limite superior em 19.75; nenhum outlier identificado pelo método, mas variabilidade elevada (IQR amplo).
 
 ![Boxplot IQR](docs/screenshots/boxplot.png)
 
 ---
 
-**Gráfico de Controle CEP** — Processo dentro dos limites UCL/LCL, mas pico no dia 12 (18 defeitos) sinaliza causa especial a investigar.
+**Gráfico de Controle CEP**: processo dentro dos limites UCL/LCL, mas pico no dia 12 (18 defeitos) sinaliza causa especial a investigar.
 
 ![Gráfico de Controle CEP](docs/screenshots/controle.png)
 
@@ -148,7 +148,7 @@ Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais informações
 ## `Autor`
 
 **Arthur Baptista dos Santos**
-RM 565346 — Inteligência Artificial · FIAP 2025–2026
+RM 565346 · Inteligência Artificial · FIAP 2025-2026
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Baptista-0077B5?logo=linkedin)](https://linkedin.com/in/arthur-baptista-dos-santos)
 [![GitHub](https://img.shields.io/badge/GitHub-Arthur--Baptista--dos--Santos-181717?logo=github)](https://github.com/Arthur-Baptista-dos-Santos)
