@@ -11,6 +11,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-orange)
 ![Seaborn](https://img.shields.io/badge/Seaborn-0.12-teal)
 ![Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-Yellow%20Belt-yellow)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
@@ -107,3 +108,19 @@ analise_qualidade/
 - **`IQR`**: (intervalo interquartil) método robusto para detectar outliers sem assumir distribuição normal
 - **`CEP`**: (controle estatístico de processo) monitora se o processo está dentro dos limites de 3 desvios padrão (UCL/LCL)
 - **`Lean Six Sigma`**: metodologia de melhoria de processos que guia as análises implementadas
+
+---
+
+## `Licença`
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais informações.
+
+---
+
+## `Autor`
+
+**Arthur Baptista dos Santos**
+RM 565346 — Inteligência Artificial · FIAP 2025–2026
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Baptista-0077B5?logo=linkedin)](https://linkedin.com/in/arthur-baptista-dos-santos)
+[![GitHub](https://img.shields.io/badge/GitHub-Arthur--Baptista--dos--Santos-181717?logo=github)](https://github.com/Arthur-Baptista-dos-Santos)
